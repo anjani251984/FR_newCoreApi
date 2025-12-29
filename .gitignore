@@ -1,0 +1,78 @@
+##########################
+## Visual Studio / .NET ##
+##########################
+
+# Build results
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+
+# Common compiled output
+*.dll
+*.exe
+*.pdb
+*.cache
+*.db
+*.mdb
+*.ldf
+*.ndf
+*.tdf
+
+# ASP.NET / Web
+wwwroot/lib/
+wwwroot/dist/
+wwwroot/node_modules/
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+# IDE stuff
+.vs/
+.vscode/
+.idea/
+
+# NuGet
+*.nupkg
+**/packages/*
+!**/packages/build/
+!**/packages/repositories.config
+
+# Node / npm
+node_modules/
+npm-debug.log*
+package-lock.json
+
+# TypeScript
+*.tsbuildinfo
+
+# Tests
+TestResults/
+*.coverage
+*.coveragexml
+
+# Entity Framework junk (NOT migrations)
+*.Designer.cs
+*.edmx.diagram
+*.edmx.layout
+
+# Logs
+*.log
+
+# JetBrains Rider
+.idea/
+
+# macOS files
+.DS_Store
+
+# Docker
+*.pid
